@@ -23,7 +23,9 @@ App de gerenciamento de tarefas diarias desenvolvido em Flutter.
 
 ## Como executar
 
+```bash
 git clone https://github.com/JoaoPedroFeG/Lista-de-Tarefas.git
 cd Lista-de-Tarefas
 flutter pub get
 flutter run
+```
